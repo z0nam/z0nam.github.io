@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>조남운 · Namun Cho</title>
+<meta name="description" content="조남운 (Namun Cho) — 제주연구원 / The Jeju Institute">
+<style>
+:root {
+  --bg: #fdfcfa; --fg: #1d1d1f; --muted: #6b6b70; --rule: #e3e1dc;
+  --accent: #1f4e8c; --btn-fg: #fff;
+  --serif: "Iowan Old Style", "Hoefler Text", "Nanum Myeongjo", "AppleMyungjo", "Noto Serif KR", Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16171a; --fg: #e6e4df; --muted: #9a9aa0; --rule: #2e3036;
+    --accent: #8db4ec; --btn-fg: #111;
+  }
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 var(--serif);
+  display: flex; align-items: center; justify-content: center; }
+a { color: var(--accent); text-decoration: none; }
+main { width: 100%; max-width: 560px; padding: 48px 24px; }
+h1 { font-weight: 500; font-size: clamp(28px, 6vw, 40px); line-height: 1.2; margin: 0 0 14px; letter-spacing: -0.01em; }
+h1 .en { display: block; font-size: .6em; color: var(--muted); margin-top: 6px; }
+.aff { margin: 0 0 28px; padding-bottom: 20px; border-bottom: 1px solid var(--rule); }
+nav { display: flex; flex-wrap: wrap; gap: 10px; }
+nav a { font: 600 14px var(--sans); border-radius: 999px; padding: 8px 18px; border: 1px solid var(--accent); }
+nav a.primary { background: var(--accent); color: var(--btn-fg); }
+nav a:hover, nav a:focus-visible { opacity: .85; }
+@media (max-width: 560px) { body { font-size: 15px; } main { padding: 40px 20px; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>조남운<span class="en">Namun Cho</span></h1>
+  <p class="aff">제주연구원 / The Jeju Institute</p>
+  <nav>
+    <a class="primary" href="https://z0nam.github.io/Namun_Cho_CV/">CV</a>
+    <a href="https://github.com/z0nam">GitHub</a>
+  </nav>
+</main>
+</body>
+</html>
